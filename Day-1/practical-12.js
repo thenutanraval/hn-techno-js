@@ -1,6 +1,5 @@
 // Practical 12 : Dictionary (Object)
 
-// Student Information
 const student = {
     id : 101,
     name : "Nutankumar Govindbhai Raval",
