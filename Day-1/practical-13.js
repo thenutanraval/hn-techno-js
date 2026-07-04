@@ -2,7 +2,7 @@
 
 // Store data of 10 students
 
-const student = [
+const students = [
     {id:1, name:"Nutan",marks:85},
     {id:2, name:"Amit", marks:72},
     {id:3, name:"Neha", marks:91},
@@ -16,8 +16,8 @@ const student = [
 ];
 
 let total = 0;
-let highest = student[0];
-let lowest = student[0];
+let highest = students[0];
+let lowest = students[0];
 let pass = 0;
 let fail = 0;
 
@@ -46,13 +46,13 @@ for(let student of students) {
 const average = total / students.length;
 
 // Display Result
-const average = total / student.length;
+// const average = total / student.length;
 
 // Display Result
-console.log("====Student Report ====");
+console.log("==== Student Report ====");
 
 console.log("Topper :", highest.name, "-", highest.marks);
-console.log("Lowest Scorer :", lowest.name, "_", lowest.marks);
+console.log("Lowest Scorer :", lowest.name, "-", lowest.marks);
 console.log("Average Marks :", average.toFixed(2));
 console.log("Pass Count :", pass);
 console.log("Fail Count", fail);
