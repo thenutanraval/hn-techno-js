@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Save form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form id="autoSaveForm">
+        <h2>Auto Save Form</h2>
+        <button type="button" id="themeBtn">🌙Dark Mode</button>
+
+        <label for="name">Name</label>
+        <input
+
+           type="text",
+           id="name",
+           placeholder="Enter Your Name"> <br><br>
+
+
+        <label for="email">Email</label>
+        <input
+        type="email",
+        id="email",
+        placeholder="Enter your email"> <br><br>
+
+
+        <label for="phone">Phone</label>
+        <input 
+        type="tel",
+        id="phone",
+        placeholder="Enter your phone number"> <br><br>
+
+        <label for="message">Message</label>
+
+        <div class="message-box">
+        <textarea
+        id="message",
+        rows="5",
+        maxlength="200",
+        placeholder="Write your message...."
+        ></textarea> <br><br>
+
+        <p id="counter">0 / 200 Characters</p>
+        </div>
+
+
+        <p id="status"></p>
+        <button type="button" id="clearBtn">
+            Clear Form
+        </button>
+    </form>
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
